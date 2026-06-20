@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS Announcements</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(135deg,#000814,#001d3d,#003566);
+
+color:white;
+
+padding:20px;
+
+}
+
+
+.header{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+
+.logo{
+
+font-size:55px;
+
+color:gold;
+
+text-shadow:0 0 20px gold;
+
+}
+
+
+.title{
+
+font-size:40px;
+
+font-weight:900;
+
+}
+
+
+.subtitle{
+
+color:#ddd;
+
+}
+
+
+.container{
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+
+.announcement{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,215,0,.4);
+
+border-radius:25px;
+
+padding:25px;
+
+margin-bottom:20px;
+
+}
+
+
+.announcement h2{
+
+color:gold;
+
+margin-bottom:10px;
+
+}
+
+
+.date{
+
+color:#00b4d8;
+
+font-size:14px;
+
+margin-bottom:10px;
+
+}
+
+
+.add{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:65px;
+
+height:65px;
+
+border:none;
+
+border-radius:50%;
+
+background:gold;
+
+color:#001d3d;
+
+font-size:35px;
+
+font-weight:bold;
+
+box-shadow:0 0 25px gold;
+
+}
+
+
+.back{
+
+display:block;
+
+text-align:center;
+
+margin-top:20px;
+
+color:gold;
+
+text-decoration:none;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<div class="logo">
+⚜
+</div>
+
+<div class="title">
+ANNOUNCEMENTS
+</div>
+
+<div class="subtitle">
+EXODUS Class Updates
+</div>
+
+</div>
+
+
+
+<div class="container">
+
+
+<div class="announcement">
+
+<h2>
+Welcome to Exodus Portal
+</h2>
+
+<div class="date">
+June 2026
+</div>
+
+<p>
+Welcome to our official class portal. Stay updated with important announcements and activities.
+</p>
+
+</div>
+
+
+
+<div class="announcement">
+
+<h2>
+No New Announcements
+</h2>
+
+<div class="date">
+Waiting for updates
+</div>
+
+<p>
+New class announcements will appear here.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+<button class="add" onclick="newAnnouncement()">
++
+</button>
+
+
+
+<a class="back" href="dashboard.html">
+← Back to Dashboard
+</a>
+
+
+
+<script>
+
+function newAnnouncement(){
+
+let title = prompt("Announcement title:");
+
+let text = prompt("Announcement details:");
+
+if(title && text){
+
+alert("Announcement created:\n\n" + title);
+
+}
+
+}
+
+</script>
+
+
+
+</body>
+
+</html>

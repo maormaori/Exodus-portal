@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS Customize</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:
+linear-gradient(135deg,#000814,#001d3d,#003566);
+
+color:white;
+
+padding:20px;
+
+}
+
+
+.box{
+
+width:100%;
+max-width:500px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid gold;
+
+border-radius:35px;
+
+padding:35px;
+
+box-shadow:0 0 30px rgba(255,215,0,.3);
+
+}
+
+
+.logo{
+
+text-align:center;
+
+font-size:60px;
+
+color:gold;
+
+text-shadow:0 0 20px gold;
+
+}
+
+
+h1{
+
+text-align:center;
+
+margin:15px 0 30px;
+
+color:white;
+
+}
+
+
+.input{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:rgba(255,255,255,.15);
+
+color:white;
+
+font-size:16px;
+
+}
+
+
+textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+
+button{
+
+width:100%;
+
+padding:16px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:25px;
+
+background:gold;
+
+color:#001d3d;
+
+font-size:18px;
+
+font-weight:bold;
+
+}
+
+
+.back{
+
+display:block;
+
+text-align:center;
+
+margin-top:20px;
+
+color:gold;
+
+text-decoration:none;
+
+}
+
+</style>
+
+</head>
+
+<script>
+
+function saveProfile(){
+
+let name = document.querySelectorAll(".input")[0].value;
+let role = document.querySelectorAll(".input")[1].value;
+let about = document.querySelectorAll("textarea")[0].value;
+let achievement = document.querySelectorAll("textarea")[1].value;
+let motto = document.querySelectorAll("textarea")[2].value;
+
+
+localStorage.setItem("name", name);
+localStorage.setItem("role", role);
+localStorage.setItem("about", about);
+localStorage.setItem("achievement", achievement);
+localStorage.setItem("motto", motto);
+
+
+alert("Profile Updated!");
+
+location.href="profile.html";
+
+}
+
+</script>
+<body>
+
+
+<div class="box">
+
+
+<div class="logo">
+⚜
+</div>
+
+
+<h1>
+Customize Profile
+</h1>
+
+
+<input class="input" placeholder="Your Name">
+
+
+<input class="input" placeholder="Your Role (Student/Officer)">
+
+
+
+<input class="input" placeholder="Profile Picture Link">
+
+
+
+<textarea class="input" placeholder="About Yourself"></textarea>
+
+
+
+<textarea class="input" placeholder="Achievements"></textarea>
+
+
+
+<textarea class="input" placeholder="Your Motto"></textarea>
+
+
+
+<button onclick="saveProfile()">
+SAVE CHANGES
+</button>
+
+
+<a class="back" href="profile.html">
+← Back to Profile
+</a>
+
+
+</div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS Gallery</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(135deg,#000814,#001d3d,#003566);
+
+color:white;
+
+padding:20px;
+
+}
+
+
+.header{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+
+.logo{
+
+font-size:55px;
+
+color:gold;
+
+text-shadow:0 0 20px gold;
+
+}
+
+
+.title{
+
+font-size:42px;
+
+font-weight:900;
+
+}
+
+
+.subtitle{
+
+color:#ddd;
+
+margin-top:5px;
+
+}
+
+
+.gallery{
+
+max-width:1000px;
+
+margin:auto;
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+}
+
+
+.photo{
+
+height:220px;
+
+border-radius:25px;
+
+background:
+
+linear-gradient(135deg,#00509d,#ffd700);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:45px;
+
+cursor:pointer;
+
+border:1px solid rgba(255,215,0,.5);
+
+transition:.4s;
+
+overflow:hidden;
+
+}
+
+
+.photo:hover{
+
+transform:translateY(-10px) scale(1.03);
+
+box-shadow:
+0 0 30px gold;
+
+}
+
+
+.label{
+
+margin-top:10px;
+
+text-align:center;
+
+color:#ffd700;
+
+font-weight:bold;
+
+}
+
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+padding:15px;
+
+border-radius:25px;
+
+}
+
+
+.add{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+border:none;
+
+background:gold;
+
+color:#001d3d;
+
+font-size:35px;
+
+font-weight:bold;
+
+box-shadow:0 0 25px gold;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<div class="logo">
+⚜
+</div>
+
+
+<div class="title">
+EXODUS GALLERY
+</div>
+
+
+<div class="subtitle">
+Memories • Events • Moments
+</div>
+
+
+</div>
+
+
+
+<div class="gallery">
+
+
+<a href="memories.html" class="card">
+
+<div class="photo">
+📸
+</div>
+
+<div class="label">
+Class Memories
+</div>
+
+</a>
+
+
+
+<a href="class-photos.html" class="card">
+
+<div class="photo">
+🏆
+</div>
+
+<div class="label">
+Achievements
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="photo">
+👥
+</div>
+
+<div class="label">
+Class Photos
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="photo">
+✨
+</div>
+
+<div class="label">
+Special Moments
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="photo">
+⚜
+</div>
+
+<div class="label">
+Exodus Memories
+</div>
+
+</div>
+
+
+
+</div>
+
+
+
+<button class="add">
++
+</button>
+
+
+</body>
+
+</html>

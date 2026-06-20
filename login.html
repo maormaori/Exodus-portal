@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS Login</title>
+
+<style>
+.btn{
+
+width:100%;
+padding:16px;
+
+margin-top:20px;
+
+border:none;
+
+border-radius:25px;
+
+background:#ffd700;
+
+color:#001d3d;
+
+font-size:18px;
+
+font-weight:900;
+
+cursor:pointer;
+
+box-shadow:0 0 20px gold;
+  
+}*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+radial-gradient(circle at top,#003566,#001d3d,#000814);
+position:relative;
+color:white;
+}
+
+/* Background Glow */
+
+.glow{
+position:absolute;
+border-radius:50%;
+filter:blur(120px);
+opacity:.25;
+}
+
+.glow1{
+width:450px;
+height:450px;
+background:gold;
+top:-150px;
+left:-150px;
+animation:move1 12s infinite alternate;
+}
+
+.glow2{
+width:400px;
+height:400px;
+background:#00b4d8;
+bottom:-150px;
+right:-150px;
+animation:move2 10s infinite alternate;
+}
+
+@keyframes move1{
+to{transform:translate(150px,100px);}
+}
+
+@keyframes move2{
+to{transform:translate(-150px,-100px);}
+}
+
+/* Floating Stars */
+
+.star{
+position:absolute;
+color:gold;
+opacity:.7;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{transform:translateY(110vh);}
+to{transform:translateY(-20vh);}
+}
+
+/* Login Box */
+
+.login-box{
+
+width:92%;
+max-width:420px;
+
+padding:40px 30px;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,215,0,.4);
+
+border-radius:35px;
+
+box-shadow:
+0 0 40px rgba(255,215,0,.2);
+
+z-index:10;
+
+}
+
+/* Emblem */
+
+.emblem{
+
+width:110px;
+height:110px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+border:3px solid gold;
+
+border-radius:50%;
+
+font-size:50px;
+
+color:gold;
+
+box-shadow:0 0 25px gold;
+
+margin-bottom:15px;
+
+}
+
+.title{
+
+font-size:40px;
+
+font-weight:900;
+
+color:white;
+
+text-shadow:
+0 0 15px gold;
+
+margin-bottom:25px;
+
+}
+
+/* Inputs */
+
+.input{
+
+width:100%;
+
+padding:16px;
+
+margin:10px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:rgba(255,255,255,.1);
+
+color:white;
+
+font-size:16px;
+
+}
+
+.input::placeholder{
+color:#ddd;
+}
+
+/* Login Button */
+
+.login-btn{
+
+width:100%;
+
+padding:16px;
+
+margin-top:15px;
+
+border:none;
+
+border-radius:20px;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+background:
+linear-gradient(45deg,#ffd700,#fff3b0);
+
+color:#001d3d;
+
+transition:.3s;
+
+}
+
+.login-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+0 0 25px gold;
+
+}
+
+/* Signup */
+
+.signup{
+
+margin-top:20px;
+
+color:#ddd;
+
+font-size:15px;
+
+}
+
+.signup a{
+
+color:gold;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+<script>
+
+function login(){
+
+let username = document.querySelectorAll(".input")[0].value;
+let password = document.querySelectorAll(".input")[1].value;
+
+
+let savedUser = localStorage.getItem("username");
+let savedPass = localStorage.getItem("password");
+
+
+if(username == savedUser && password == savedPass){
+
+alert("Login Successful!");
+
+window.location="dashboard.html";
+
+}
+
+else{
+
+alert("Wrong username or password!");
+
+}
+
+}
+
+</script>
+<script>
+
+function goLogin(){
+
+window.location.href="dashboard.html";
+
+}
+
+</script>
+<script>
+
+function login(){
+
+let password = document.querySelector('input[type="password"]').value;
+
+
+if(password == "1234"){
+
+alert("Login Successful!");
+window.location="dashboard.html";
+
+}
+
+else{
+
+alert("Wrong Password!");
+
+}
+
+}
+
+</script>
+<body>
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+
+<div class="star" style="left:10%;animation-duration:8s;">✦</div>
+<div class="star" style="left:25%;animation-duration:11s;">✦</div>
+<div class="star" style="left:50%;animation-duration:9s;">✦</div>
+<div class="star" style="left:75%;animation-duration:12s;">✦</div>
+<div class="star" style="left:90%;animation-duration:10s;">✦</div>
+
+<div class="login-box">
+
+<div class="emblem">
+⚜
+</div>
+
+<div class="title">
+LOGIN
+</div>
+
+<input type="text" class="input" placeholder="Username">
+
+<input type="password" class="input" placeholder="Password">
+
+<button onclick="window.location.href='dashboard.html'" class="login-btn">
+LOGIN
+</button>
+
+<div class="signup">
+No account?
+<a href="signup.html">Create Account</a>
+</div>
+
+</div>
+
+</body>
+
+</html>

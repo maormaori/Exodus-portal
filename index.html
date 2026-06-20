@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS | Grade 7 2026-2027</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+radial-gradient(circle at top,#003566,#001d3d,#000814);
+color:white;
+position:relative;
+}
+
+/* Background glow */
+
+.glow1,
+.glow2{
+position:absolute;
+border-radius:50%;
+filter:blur(120px);
+opacity:.25;
+}
+
+.glow1{
+width:450px;
+height:450px;
+background:#ffd700;
+top:-150px;
+left:-150px;
+animation:move1 10s infinite alternate;
+}
+
+.glow2{
+width:400px;
+height:400px;
+background:#00b4d8;
+bottom:-150px;
+right:-150px;
+animation:move2 12s infinite alternate;
+}
+
+@keyframes move1{
+to{transform:translate(150px,100px);}
+}
+
+@keyframes move2{
+to{transform:translate(-120px,-100px);}
+}
+
+/* Floating particles */
+
+.particle{
+position:absolute;
+font-size:20px;
+color:#ffd700;
+opacity:.7;
+animation:float linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(110vh);
+}
+to{
+transform:translateY(-20vh);
+}
+}
+
+/* Main container */
+
+.portal{
+
+width:92%;
+max-width:550px;
+
+padding:50px 30px;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,215,0,.4);
+
+border-radius:35px;
+
+box-shadow:
+0 0 40px rgba(255,215,0,.2);
+
+z-index:10;
+
+}
+
+/* Saint Louis emblem */
+
+.emblem{
+
+width:130px;
+height:130px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:60px;
+
+border-radius:50%;
+
+border:3px solid gold;
+
+color:gold;
+
+box-shadow:
+0 0 25px gold;
+
+animation:spin 15s linear infinite;
+
+}
+
+@keyframes spin{
+100%{
+transform:rotate(360deg);
+}
+}
+
+.school{
+
+margin-top:20px;
+
+font-size:18px;
+
+letter-spacing:5px;
+
+color:#ffd700;
+
+}
+
+.title{
+
+width:100%;
+
+text-align:center;
+
+font-size:58px;
+
+font-weight:900;
+
+margin-top:15px;
+
+color:white;
+
+text-shadow:
+0 0 15px gold,
+0 0 30px gold;
+
+}
+
+.grade{
+
+margin-top:10px;
+
+font-size:20px;
+
+font-weight:bold;
+
+color:#ffd700;
+
+}
+
+.subtitle{
+
+margin-top:15px;
+
+font-size:20px;
+
+font-family:cursive;
+
+opacity:.9;
+
+}
+
+.enter{
+
+margin-top:30px;
+
+padding:16px 40px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+font-size:18px;
+
+background:
+linear-gradient(45deg,#ffd700,#fff3b0);
+
+color:#001d3d;
+
+transition:.3s;
+
+}
+
+.enter:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+0 0 25px gold;
+
+}
+
+.footer{
+
+margin-top:25px;
+
+font-size:14px;
+
+opacity:.7;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="glow1"></div>
+<div class="glow2"></div>
+
+<div class="particle" style="left:10%;animation-duration:8s;">✦</div>
+<div class="particle" style="left:25%;animation-duration:11s;">✦</div>
+<div class="particle" style="left:50%;animation-duration:9s;">✦</div>
+<div class="particle" style="left:75%;animation-duration:12s;">✦</div>
+<div class="particle" style="left:90%;animation-duration:10s;">✦</div>
+
+<div class="portal">
+
+<div class="emblem">
+⚜
+</div>
+
+<div class="school">
+SAINT LOUIS
+</div>
+
+<div class="title">
+EXODUS
+</div>
+
+<div class="grade">
+GRADE 7 • 2026–2027
+</div>
+
+<div class="subtitle">
+Beyond Learning, Towards Excellence
+</div>
+
+<a href="login.html" class="enter">
+ENTER PORTAL
+</a>
+
+<div class="footer">
+Exodus Class Portal
+</div>
+
+</div>
+
+</body>
+</html>

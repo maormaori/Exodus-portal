@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#000814,#001d3d,#003566);
+min-height:100vh;
+padding:20px;
+color:white;
+}
+
+.header{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+.logo{
+
+font-size:55px;
+
+color:gold;
+
+text-shadow:
+0 0 15px gold;
+
+}
+
+.title{
+
+font-size:42px;
+
+font-weight:900;
+
+margin-top:10px;
+
+}
+
+.subtitle{
+
+color:#ddd;
+
+margin-top:5px;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+
+gap:20px;
+
+max-width:900px;
+
+margin:auto;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,215,0,.4);
+
+border-radius:25px;
+
+padding:25px;
+
+text-align:center;
+
+text-decoration:none;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+0 0 25px rgba(255,215,0,.4);
+
+}
+
+.icon{
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+.name{
+
+font-size:18px;
+
+font-weight:bold;
+
+color:#ffd700;
+
+}
+
+.desc{
+
+font-size:13px;
+
+color:#ddd;
+
+margin-top:5px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<div class="logo">⚜</div>
+
+<div class="title">EXODUS</div>
+
+<div class="subtitle">
+Grade 7 • 2026–2027
+</div>
+
+</div>
+
+<div class="grid">
+
+<a href="members.html" class="card">
+<div class="icon">👥</div>
+<div class="name">Members</div>
+<div class="desc">Class officers & students</div>
+</a>
+
+<a href="profile.html" class="card">
+<div class="icon">👤</div>
+<div class="name">My Profile</div>
+<div class="desc">View your profile</div>
+</a>
+
+<a href="announcements.html" class="card">
+<div class="icon">📢</div>
+<div class="name">Announcements</div>
+<div class="desc">Latest updates</div>
+</a>
+
+<a href="gallery.html" class="card">
+<div class="icon">🖼️</div>
+<div class="name">Gallery</div>
+<div class="desc">Photos & memories</div>
+</a>
+
+<a href="events.html" class="card">
+<div class="icon">📅</div>
+<div class="name">Events</div>
+<div class="desc">Upcoming activities</div>
+</a>
+
+<a href="achievements.html" class="card">
+<div class="icon">🏆</div>
+<div class="name">Achievements</div>
+<div class="desc">Class accomplishments</div>
+</a>
+
+</div>
+
+</body>
+</html>

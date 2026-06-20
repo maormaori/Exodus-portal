@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EXODUS | Create Account</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+overflow:hidden;
+
+background:
+linear-gradient(135deg,#000814,#001d3d,#003566);
+
+position:relative;
+
+}
+
+/* Animated Background */
+
+.bg-circle{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(100px);
+
+opacity:.25;
+
+animation:float 10s infinite alternate ease-in-out;
+
+}
+
+.c1{
+
+width:350px;
+height:350px;
+
+background:gold;
+
+top:-120px;
+left:-120px;
+
+}
+
+.c2{
+
+width:300px;
+height:300px;
+
+background:#00b4d8;
+
+bottom:-100px;
+right:-100px;
+
+}
+
+@keyframes float{
+
+from{
+transform:translate(0,0);
+}
+
+to{
+transform:translate(80px,50px);
+}
+
+}
+
+/* Main Card */
+
+.card{
+
+width:92%;
+max-width:430px;
+
+padding:35px;
+
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(25px);
+
+border:1px solid rgba(255,215,0,.5);
+
+border-radius:35px;
+
+box-shadow:
+0 0 40px rgba(255,215,0,.2);
+
+position:relative;
+z-index:10;
+
+}
+
+/* Logo */
+
+.logo{
+
+width:110px;
+height:110px;
+
+margin:auto;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+border:3px solid gold;
+border-radius:50%;
+
+font-size:50px;
+
+color:gold;
+
+box-shadow:
+0 0 25px gold;
+
+margin-bottom:20px;
+
+}
+
+/* Text */
+
+.title{
+
+font-size:34px;
+
+font-weight:900;
+
+color:white;
+
+text-shadow:
+0 0 15px gold;
+
+margin-bottom:5px;
+
+}
+
+.subtitle{
+
+color:#ddd;
+
+margin-bottom:25px;
+
+}
+
+/* Inputs */
+
+.input{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:rgba(255,255,255,.1);
+
+color:white;
+
+font-size:15px;
+
+}
+
+.input::placeholder{
+
+color:#ddd;
+
+}
+
+/* Button */
+
+.btn{
+
+width:100%;
+
+padding:15px;
+
+margin-top:15px;
+
+border:none;
+
+border-radius:20px;
+
+font-size:17px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+background:
+linear-gradient(45deg,#ffd700,#fff3b0);
+
+color:#001d3d;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+0 0 25px gold;
+
+}
+
+/* Login Link */
+
+.bottom{
+
+margin-top:20px;
+
+color:#ddd;
+
+font-size:14px;
+
+}
+
+.bottom a{
+
+color:gold;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+<script>
+
+function createAccount(){
+
+let username = document.querySelectorAll(".input")[0].value;
+let password = document.querySelectorAll(".input")[1].value;
+let confirm = document.querySelectorAll(".input")[2].value;
+
+
+if(username=="" || password==""){
+alert("Fill up all fields");
+return;
+}
+
+
+if(password != confirm){
+alert("Passwords do not match");
+return;
+}
+
+
+localStorage.setItem("username", username);
+localStorage.setItem("password", password);
+
+
+alert("Account Created!");
+
+window.location="login.html";
+
+}
+
+</script>
+<body>
+
+<div class="bg-circle c1"></div>
+<div class="bg-circle c2"></div>
+
+<div class="card">
+
+<div class="logo">
+⚜
+</div>
+
+<div class="title">
+CREATE ACCOUNT
+</div>
+
+<div class="subtitle">
+Join Grade 7 Exodus
+</div>
+
+<input class="input" type="text" placeholder="Username">
+
+<input class="input" type="password" placeholder="Password">
+
+<input class="input" type="password" placeholder="Confirm Password">
+
+<button class="btn" onclick="createAccount()">
+CREATE ACCOUNT
+</button>
+
+<div class="bottom">
+Already have an account?
+<a href="login.html">Login</a>
+</div>
+
+</div>
+
+</body>
+</html>
